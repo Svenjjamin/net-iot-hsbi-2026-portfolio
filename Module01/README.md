@@ -1,10 +1,16 @@
 # Module 1
 
+## Learning Goals
+
+You can see the detailed achievements in the respective Learning Goal section in Jans repository:
+[a Jans Repository Learning Goals](https://github.com/JaGrHSBI/net-iot-hsbi-2026-portfolio/blob/main/Module01/README.md)
+
+
 ## Who am I?
 
 ### Programming experience?
-    - experience in basic Python/Data Analysis and basic web design via html, css and javascript?
-    - Django Framework, which combine all of the above
+    - experience in basic Python/Data Analysis and basic web design (html, css and javascript)
+    - Django Framework which combines all of the above
 
 ### Microcontroller?
     - worked a bit with Arduino and gyrosensors, transferring the sensor data per Arduino script to NodeRed and building an Interface in Node Red to visualize the data 
@@ -26,18 +32,18 @@
     - afterwards being able to create my own network for various devices
 
 ## My pod
-We are Jan and Sven
-Jans repository:
-[a link](https://github.com/JaGrHSBI/net-iot-hsbi-2026-portfolio/blob/main/README.md)
+We are Jan and Sven.
+
+[Jans Repository](https://github.com/JaGrHSBI/net-iot-hsbi-2026-portfolio/blob/main/README.md)
 
 
 ## Pre-study-artefact
 
 ### Show one artefact from Module 0
-[a relative link](../PreStudy/pictures/Screenshot_mqttx.png)
+[MQTTX](../PreStudy/pictures/Screenshot_mqttx.png)
 
 ### Explain one thing you understood only after doing it.
-Dass die IP Adresse quasi Postadresse des Gerät ist, jedoch für unterschiedliche Anwendungen unterschedliche Adressen benutzt werden.
+Dass die IP Adresse quasi Postadresse des Gerät ist, jedoch für unterschiedliche Anwendungen unterschiedliche Adressen benutzt werden.
 
 ### Name one question you still have — we park them on the board and pick them up during the day.
 
@@ -52,41 +58,44 @@ A layer is a conceptual level in a network model, grouping related responsibilit
 
 ## study log
 ### Task 1: Study in your pod
-[a link](https://github.com/JaGrHSBI/net-iot-hsbi-2026-portfolio/blob/main/Module01/README.md)
+[Jans Repository Task 1](https://github.com/JaGrHSBI/net-iot-hsbi-2026-portfolio/blob/main/Module01/README.md)
 
 ### Task 2: Explain & share with another pod
-4. [a link](https://github.com/SebasAbt/net-iot-hsbi-2026-portfolio/blob/main/Module01/01-Foundation-and-Masterclass.md)
+4. [Sebatians Repo](https://github.com/SebasAbt/net-iot-hsbi-2026-portfolio/blob/main/Module01/01-Foundation-and-Masterclass.md)
     Uns gefällt die klare gegenüberstellung der beiden Modelle OSI und TCP/IP
 
 ### Task 3: First contact — hello, Node-RED
 Work through Phase 1 of the workshop workbook (connect to the room Wi-Fi, open your own Node-RED, inject → debug, “Hello IoT!”).
 Portfolio evidence: a screenshot of inject → debug with the arriving payload, and one sentence naming publisher, broker, and subscriber.
 Pictures:
-[a link](https://github.com/JaGrHSBI/net-iot-hsbi-2026-portfolio/blob/main/Module01/pictures)
+[Jans Repo](https://github.com/JaGrHSBI/net-iot-hsbi-2026-portfolio/blob/main/Module01/pictures/node-red-start.png)
 --Beschreibung der Datenverarbeiten--
-[a link](https://github.com/JaGrHSBI/net-iot-hsbi-2026-portfolio/blob/main/Module01/README.md)
+[Jans Repo](https://github.com/JaGrHSBI/net-iot-hsbi-2026-portfolio/blob/main/Module01/README.md)
 
 publisher stick
-broker: nodered server?
-subscriber: debug node?
+broker: nodered server
+subscriber: debug node
 
 ### Task 4: Your stick answers — buttons, LED, screen
 Work through Phase 2 (listen to <id>/home, toggle the onboard LED via <id>/led/set, print to the screen via <id>/console/set).
 Pictures:
-[a link](https://github.com/JaGrHSBI/net-iot-hsbi-2026-portfolio/blob/main/Module01/pictures)
+[Node-red-toggle](https://github.com/JaGrHSBI/net-iot-hsbi-2026-portfolio/blob/main/Module01/pictures/jsworks.png)
 --Beschreibung der Datenverarbeiten--
-[a link](https://github.com/JaGrHSBI/net-iot-hsbi-2026-portfolio/blob/main/Module01/README.md)
+[Jans Repo](https://github.com/JaGrHSBI/net-iot-hsbi-2026-portfolio/blob/main/Module01/README.md)
 
 ### Task 5: The domino chain — the room becomes a network
 Build Phase 3: your button press toggles your neighbour's LED (<neighbour-id>/led/set — the pod sitting next to you; the last pod wraps around to the first). Then pull the chain once with the whole room.
+
 Pictures:
-[a link](https://github.com/JaGrHSBI/net-iot-hsbi-2026-portfolio/blob/main/Module01/pictures)
+[Jans Repo Pictures](https://github.com/JaGrHSBI/net-iot-hsbi-2026-portfolio/blob/main/Module01/pictures)
+
 --Beschreibung der Datenverarbeiten--
-[a link](https://github.com/JaGrHSBI/net-iot-hsbi-2026-portfolio/blob/main/Module01/README.md)
+[Jans Repo](https://github.com/JaGrHSBI/net-iot-hsbi-2026-portfolio/blob/main/Module01/README.md)
 
 ### Task 6: A real sensor, and an OTA deploy
 Connect the Dallas DS18B20 and run Phase 4. If your pod has the pre-soldered Grove protoboard, plug it into the Grove port — the sensor is on GPIO32, and the instructor uncomments ds18b20(temp, 32);. If you only have the bare sensor, wire DATA to G26 and the instructor uses ds18b20(temp, 26);. Either way the deploy goes over the air. Subscribe to <id>/temp.
 
+## Disclaimer: The follwowing tasks werent possible for us to do in class, so we are describing concepts of what we would do, to solve them.
 
 ### Task 7
 **Concept — The control-room dashboard**
@@ -130,12 +139,6 @@ The broker and Node-RED may be software on the same class server; the sketch sho
 
 **Report sentence:** A small sensor lets Tobias see when the mill is getting too cold, giving him a chance to protect the batch before it is lost.
 
-## Learning Goals
-
-> **How to use the learning goals.** Copy the module's learning goals from the course workbook into the block below. Keep the `LG1`, `LG2`, … IDs and a one-word keyword. In each task, write `Proves: LG2` (or link to `[LG2](#lg2)`) so you can find the evidence quickly at checkpoint time. In the **Evidence** line under each goal, link to the task that proves it.
-
-You can see the detailed achievements in the respective Learning Goal section in Jans repository:
-[a link](https://github.com/JaGrHSBI/net-iot-hsbi-2026-portfolio/blob/main/Module01/README.md)
 
 ## Reflection 1
 

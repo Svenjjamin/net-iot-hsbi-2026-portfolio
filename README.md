@@ -49,9 +49,11 @@
 > - If you want to take a class on git and even potentially get certified:
 >   https://education.github.com/experiences/foundations_certificate
 
-Author: <replace these pointy brackets with your full name>
+Author: <Sven Christopher Wisnicki>
 
-My partner is <replace these pointy brackets with their full name>, [portfolio link](https://github.com/partner/iot-portfolio)
+We are Jan and Sven.
+
+[Jans Repository](https://github.com/JaGrHSBI/net-iot-hsbi-2026-portfolio/blob/main/README.md)
 
 In my team for the final project, I also had the following members:
 - <replace these pointy brackets with their full name>, [portfolio link](https://github.com/partner/iot-portfolio)
